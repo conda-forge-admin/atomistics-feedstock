@@ -29,10 +29,10 @@ requirements:
     - hatch-vcs
   run:
     - python >=${{ python_min }}
-    - ase >=3.23.0,<3.30.0
+    - ase >=3.23.0,<3.31.0
     - numpy >=1.26.4,<2.6.0
     - scipy >=1.11.2,<1.19.0
-    - spglib >=2.0.2,<2.8.0
+    - spglib >=2.0.2,<2.9.0
 tests:
   - python:
       imports:
